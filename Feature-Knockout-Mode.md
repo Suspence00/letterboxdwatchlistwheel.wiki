@@ -13,6 +13,7 @@
     *   The wheel spins again with the remaining movies.
     *   This repeats automatically.
 5.  **The Winner:** The last movie remaining on the wheel is the winner!
+6.  **Final Contenders:** As movies are eliminated, the **Final Contenders** list below the wheel updates. Each movie in the list has a color swatch matching its slice on the wheel, making it easy to track which survivors are still in the game.
 
 ## Inverse Weighting
 
